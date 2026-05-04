@@ -1,0 +1,7 @@
+{
+  "crons": [
+    { "path": "/api/send", "schedule": "*/2 * * * *" },
+    { "path": "/api/reset-counters", "schedule": "0 0 * * *" },
+    { "path": "/api/health-check", "schedule": "0 6 * * *" }
+  ]
+}
